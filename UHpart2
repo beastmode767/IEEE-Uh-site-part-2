@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE Student Branch | University of Houston</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ieeeBlue: '#00629B',
+                        uhRed: '#C8102E',
+                        obsidian: '#0F172A',
+                        slateDark: '#1E293B'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-gray-100 font-sans antialiased selection:bg-uhRed selection:text-white">
+
+    <div class="bg-gradient-to-r from-uhRed to-red-700 text-center py-2.5 px-4 text-xs font-bold tracking-wide uppercase shadow-inner relative z-50">
+        🔥 <span class="text-white">2026 - 2027 Officer Applications are Active!</span> 
+        <a href="#join" class="underline ml-2 hover:text-gray-200 transition-colors">Apply to Leadership HUD →</a>
+    </div>
+
+    <nav class="sticky top-0 z-40 bg-obsidian/80 backdrop-blur-md border-b border-slate-800 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-ieeeBlue rounded-lg flex items-center justify-center text-white font-black text-xl tracking-tighter shadow-md shadow-ieeeBlue/20">UH</div>
+                    <div class="flex flex-col">
+                        <span class="font-black text-sm tracking-widest text-white uppercase">IEEE</span>
+                        <span class="text-[10px] text-gray-400 font-medium tracking-tight -mt-1">Student Branch</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-wider">
+                    <a href="#hero" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="#membership" class="text-gray-400 hover:text-white transition-colors">Membership</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white transition-colors">Project Labs</a>
+                    <a href="#events" class="text-gray-400 hover:text-white transition-colors">Timeline</a>
+                </div>
+                <div>
+                    <a href="#membership" class="inline-flex items-center justify-center px-4 h-9 text-xs font-bold uppercase tracking-wider text-white bg-ieeeBlue rounded border border-blue-500/30 shadow-lg shadow-ieeeBlue/20 hover:bg-blue-600 transition-all">Portal Access</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="relative bg-gradient-to-b from-obsidian via-slate-900 to-slate-900 pt-20 pb-28 overflow-hidden border-b border-slate-800">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-ieeeBlue/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-uhRed/5 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="space-y-6 lg:col-span-7 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 bg-slate-800 border border-slate-700 px-3 py-1 rounded-md text-[11px] font-bold tracking-widest text-blue-400 uppercase">
+                    <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>
+                    <span>Cullen College of Engineering // Est. 1975</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
+                    Advancing Tech for <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-red-400">Humanity at UH</span>
+                </h1>
+                <p class="text-slate-400 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-medium leading-relaxed">
+                    Over 50 years of chapter legacy powering hardware integration, professional firmware engineering pipelines, and elite corporate technical recruitment networks.
+                </p>
+                
+                <div class="bg-slate-800/60 border border-slate-700 p-4 rounded-xl max-w-lg mx-auto lg:mx-0 flex items-start space-x-3 text-left">
+                    <span class="text-xl mt-0.5">📍</span>
+                    <div>
+                        <div class="text-xs font-bold text-gray-200 uppercase tracking-wide">New Core Headquarters Facility</div>
+                        <div class="text-xs font-mono text-gray-400 mt-0.5">Teaching Unit 2, Suite 43 (Rooms 43G & 43F)</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#membership" class="inline-flex items-center justify-center px-6 h-12 font-bold text-xs uppercase tracking-wider text-white bg-uhRed border border-red-500/30 rounded shadow-lg shadow-uhRed/20 hover:bg-red-700 transition-all">Lock In Membership</a>
+                    <a href="#projects" class="inline-flex items-center justify-center px-6 h-12 font-bold text-xs uppercase tracking-wider text-gray-300 border border-slate-700 rounded bg-slate-800/40 hover:bg-slate-800 hover:text-white transition-all">Explore Labs</a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 hidden lg:flex justify-center relative">
+                <div class="w-full max-w-[360px] bg-slate-800/40 border border-slate-700/60 p-6 rounded-2xl shadow-2xl relative backdrop-blur-sm font-mono text-xs text-slate-400 space-y-6">
+                    <div class="flex justify-between items-center border-b border-slate-700/60 pb-3">
+                        <span class="text-blue-400 font-bold text-[10px] tracking-widest">SYSTEMS_CONSOLE</span>
+                        <span class="w-2 h-2 bg-emerald-400 rounded-full"></span>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="text-gray-300 font-bold text-sm">IEEE_UH_MAIN_NODE</div>
+                        <div class="text-[11px] opacity-70">Uptime: 51 Years // Stable</div>
+                        <div class="w-full bg-slate-700 h-1.5 rounded overflow-hidden">
+                            <div class="bg-ieeeBlue h-full w-[85%]"></div>
+                        </div>
+                    </div>
+                    <div class="border-t border-slate-700/60 pt-4 space-y-1 text-[11px]">
+                        <div>&gt; MARS_ROVER: ACTIVE</div>
+                        <div>&gt; UAV_DRONE_ARRAY: ACTIVE</div>
+                        <div>&gt; CHILI_COOKOFF: STAGING</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-obsidian border-b border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-[10px] font-bold tracking-widest text-slate-500 uppercase mb-4">Enterprise Corporate Partners // Platinum Tier</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-60 grayscale hover:grayscale-0 transition-all duration-300">
+                <span class="text-white font-black text-lg tracking-wider bg-slate-800/40 px-5 py-2 border border-slate-700 rounded-md">WILLIAMS COMPANIES</span>
+                <span class="text-white font-black text-lg tracking-wider bg-slate-800/40 px-5 py-2 border border-slate-700 rounded-md">POWELL INDUSTRIES</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="membership" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-wider text-white">Membership Terminal Matrix</h2>
+                <div class="h-1 w-16 bg-uhRed mx-auto rounded-full"></div>
+                <p class="text-slate-400 text-sm max-w-xl mx-auto">Get full administrative clearances to our hardware infrastructure hubs, storage banks, and elite professional resources.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 items-start">
+                <div class="lg:col-span-2 bg-slate-800/30 border border-slate-800 p-8 rounded-2xl space-y-6">
+                    <h3 class="text-lg font-bold text-white uppercase tracking-wide border-b border-slate-800 pb-3">Cleared Access Privileges</h3>
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <div class="text-sm font-bold text-blue-400">01 / Lounge Authorization</div>
+                            <p class="text-xs text-slate-400 leading-relaxed">Full standard operational access to the new workspace array (TU2-43) for engineering study and hardware assembly workflows.</p>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-sm font-bold text-blue-400">02 / Hardware Resources</div>
+                            <p class="text-xs text-slate-400 leading-relaxed">Check out equipment arrays, soldering hardware banks, test beds, and processing lab components for personal research buildouts.</p>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-sm font-bold text-blue-400">03 / Workshop Archives</div>
+                            <p class="text-xs text-slate-400 leading-relaxed">Priority entry to specialized technical paths covering solid-state architectures, layout designs, and embedded software platforms.</p>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="text-sm font-bold text-blue-400">04 / Point Accumulation</div>
+                            <p class="text-xs text-slate-400 leading-relaxed">Log involvement points across events throughout the semester to unlock tiered competitive prize frameworks on the network ledger.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-b from-slate-800 to-obsidian border-2 border-ieeeBlue/40 p-8 rounded-2xl text-center space-y-6 shadow-xl relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-ieeeBlue text-white text-[9px] font-black tracking-widest uppercase px-3 py-1 rounded">OFFICIAL PORTAL REGISTRATION</div>
+                    <div class="space-y-1">
+                        <div class="text-xs font-bold uppercase tracking-widest text-slate-400">Tier Configuration</div>
+                        <div class="text-3xl font-black text-white">$15 <span class="text-xs font-medium text-slate-400 uppercase tracking-normal">/ Semester</span></div>
+                        <div class="text-sm font-bold text-slate-300 py-1">OR</div>
+                        <div class="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-300">$30 <span class="text-xs font-medium text-slate-400 uppercase tracking-normal">/ Full Academic Year</span></div>
+                    </div>
+                    <div class="bg-slate-900/60 border border-slate-800 p-3 rounded-lg text-[11px] text-slate-400 italic font-medium">
+                        *Full Academic Year configuration packs include the premium 2026 custom IEEE branch graphic apparel text asset.
+                    </div>
+                    <a href="#join" class="w-full inline-flex items-center justify-center h-11 text-xs font-bold uppercase tracking-wider text-white bg-ieeeBlue hover:bg-blue-600 rounded shadow-md transition-all">Execute Onboarding</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-obsidian border-t border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-wider text-white">Active Technical Project Labs</h2>
+                <div class="h-1 w-16 bg-ieeeBlue mx-auto rounded-full"></div>
+                <p class="text-slate-400 text-sm max-w-xl mx-auto">Where theoretical computation principles intersect with production-grade mechanical hardware deployment.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-xl space-y-3 hover:border-slate-700 transition-all group">
+                    <div class="text-xs font-mono font-bold tracking-widest text-uhRed uppercase">LAB_01 // URC_DIVISION</div>
+                    <h3 class="text-base font-bold text-white tracking-wide group-hover:text-blue-400 transition-colors">Mars Rover Team</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Engineering high-durability mechanical platforms, custom sensor integration blocks, and navigation systems for the University Rover Challenge.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-xl space-y-3 hover:border-slate-700 transition-all group">
+                    <div class="text-xs font-mono font-bold tracking-widest text-blue-400 uppercase">LAB_02 // FLIGHT_CORE</div>
+                    <h3 class="text-base font-bold text-white tracking-wide group-hover:text-blue-400 transition-colors">UAV / Drones Array</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Developing carbon-chassis micro aerial setups, flight controller configurations, sensor monitoring tracking loops, and autonomous flight matrices.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-xl space-y-3 hover:border-slate-700 transition-all group">
+                    <div class="text-xs font-mono font-bold tracking-widest text-emerald-400 uppercase">LAB_03 // COGNITIVE_MECH</div>
+                    <h3 class="text-base font-bold text-white tracking-wide group-hover:text-blue-400 transition-colors">Robot Arms + Custom AI</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Integrating spatial tracking analytics frameworks with physical manipulator arms to map adaptive physical control matrices in real time.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-5 rounded-xl space-y-3 hover:border-slate-700 transition-all group">
+                    <div class="text-xs font-mono font-bold tracking-widest text-purple-400 uppercase">LAB_04 // AUTONOMOUS_TRACK</div>
+                    <h3 class="text-base font-bold text-white tracking-wide group-hover:text-blue-400 transition-colors">Line Following Arrays</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Optimizing rapid photodiode response circuits and high-frequency control loops to maximize velocity path tracking performance thresholds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-wider text-white">Flagship Event Timeline</h2>
+                <div class="h-1 w-16 bg-uhRed mx-auto rounded-full"></div>
+                <p class="text-slate-400 text-sm max-w-xl mx-auto">Review scheduled technical workshops, community programs, and networking platforms on the calendar loop.</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-slate-800/40 border border-slate-800/80 p-5 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-l-uhRed">
+                    <div class="space-y-1">
+                        <div class="text-[10px] font-mono font-black uppercase tracking-wider text-uhRed">ANNUAL TRADITION // KEYSTONE FIELD RUN</div>
+                        <h3 class="text-base font-bold text-white tracking-wide">The 46th Annual IEEE Chili Cook-Off</h3>
+                        <p class="text-slate-400 text-xs">An open infrastructure engineering tradition on the Engineering Building 1 Lawn. Features cross-org food prep showdowns, structural engineering games, and active corporate recruitment access panels.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="inline-flex px-2.5 py-1 rounded text-[10px] font-bold uppercase tracking-wide bg-slate-800 text-gray-300 border border-slate-700">D1 Lawn Area</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/40 border border-slate-800/80 p-5 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-l-ieeeBlue">
+                    <div class="space-y-1">
+                        <div class="text-[10px] font-mono font-black uppercase tracking-wider text-ieeeBlue">NETWORKING ASSEMBLY</div>
+                        <h3 class="text-base font-bold text-white tracking-wide">Circuit Speed Dating</h3>
+                        <p class="text-slate-400 text-xs">Fast-paced, timed breakout mixers mapping group study partners, platform assignment teams, and technical review pods across electrical and computer tracks.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="inline-flex px-2.5 py-1 rounded text-[10px] font-bold uppercase tracking-wide bg-slate-800 text-gray-300 border border-slate-700">Lounge Node</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/40 border border-slate-800/80 p-5 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-l-emerald-500">
+                    <div class="space-y-1">
+                        <div class="text-[10px] font-mono font-black uppercase tracking-wider text-emerald-400">HARDWARE BUILD ROOM</div>
+                        <h3 class="text-base font-bold text-white tracking-wide">Makers' Social & 3D Slicing Workshop</h3>
+                        <p class="text-slate-400 text-xs">Hands-on layout session focused on configuring parameters inside design slicing engines and writing functional low-level microcontroller scripts.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="inline-flex px-2.5 py-1 rounded text-[10px] font-bold uppercase tracking-wide bg-slate-800 text-gray-300 border border-slate-700">Lab Suite 43</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/40 border border-slate-800/80 p-5 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-l-purple-500">
+                    <div class="space-y-1">
+                        <div class="text-[10px] font-mono font-black uppercase tracking-wider text-purple-400">JOINT CORPORATE PIPELINE</div>
+                        <h3 class="text-base font-bold text-white tracking-wide">SASE x IEEE Corporate Information Sessions</h3>
+                        <p class="text-slate-400 text-xs">Collaborative executive forums pairing multiple engineering divisions to review onboarding options with visiting teams from energy and industrial frameworks like Valaris and Dashiell.</p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="inline-flex px-2.5 py-1 rounded text-[10px] font-bold uppercase tracking-wide bg-slate-800 text-gray-300 border border-slate-700">Theater Room</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="join" class="py-24 bg-obsidian border-t border-slate-800">
+        <div class="max-w-md mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10 space-y-2">
+                <h2 class="text-2xl font-black uppercase tracking-wider text-white">Communications Console</h2>
+                <p class="text-slate-400 text-xs font-medium">Transmit inquiries to technical officer routes or initiate structural membership pipelines.</p>
+            </div>
+            
+            <form class="bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-4" onsubmit="event.preventDefault(); alert('Transmission acknowledged.');">
+                <div>
+                    <label class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Student Contact Email</label>
+                    <input type="email" required placeholder="cougarnet@uh.edu" class="w-full h-11 px-3 bg-slate-800 border border-slate-700 rounded text-slate-100 placeholder:text-slate-500 focus:ring-1 focus:ring-ieeeBlue focus:border-ieeeBlue outline-none text-xs tracking-wide transition-all font-mono">
+                </div>
+                <div>
+                    <label class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Inquiry Routing Path</label>
+                    <select class="w-full h-11 px-3 bg-slate-800 border border-slate-700 rounded text-slate-100 focus:ring-1 focus:ring-ieeeBlue focus:border-ieeeBlue outline-none text-xs tracking-wide transition-all">
+                        <option>General Membership Outreach</option>
+                        <option>Sponsorship & Corporate Inquiries</option>
+                        <option>Project Lab Technical Teams</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Transmission Message Content</label>
+                    <textarea rows="4" required placeholder="Enter message text parameters..." class="w-full p-3 bg-slate-800 border border-slate-700 rounded text-slate-100 placeholder:text-slate-500 focus:ring-1 focus:ring-ieeeBlue focus:border-ieeeBlue outline-none text-xs tracking-wide transition-all resize-none"></code-placeholder>
+                </div>
+                <button type="submit" class="w-full h-11 bg-ieeeBlue hover:bg-blue-600 border border-blue-500/20 text-white font-bold text-xs uppercase tracking-widest rounded shadow-md transition-colors mt-2">Submit Transmission</button>
+                
+                <div class="text-center pt-2 border-t border-slate-800/80">
+                    <span class="text-[10px] font-mono text-slate-500">Corporate Trunk: <a href="mailto:sponsorship.ieee.uh@gmail.com" class="text-blue-400 hover:underline">sponsorship.ieee.uh@gmail.com</a></span>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 font-mono text-[10px]">
+            <p>&copy; 2026 IEEE Student Branch at the University of Houston. System compilation completely active.</p>
+            <p class="max-w-xl mx-auto opacity-40 leading-relaxed">This terminal operations directory interface maintains unique regional processing independent of global institute administrative bodies.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
